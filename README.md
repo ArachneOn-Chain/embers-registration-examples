@@ -21,7 +21,7 @@ node tools/prepare-parent.js \
 
 Key docs
 - PRD: docs/PRD-registration-system.md
-- Phase 1: docs/reg-phases/phase-1-mvp.md (MVP complete; ready for Phase 2)
+- Phase 1: docs/reg-phases/phase-1-poc.md (PoC complete; ready for Phase 2)
 - Testing (regtest walkthrough): docs/testing/testing-1-MVP.md
 - Schema: docs/specs/buyer_registration.v1.md
 
